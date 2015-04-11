@@ -4,4 +4,4 @@ After you finished installing laravel, verify if your OS has mcrypt installed, i
 sudo apt-get install mcrypt<br/>
 sudo php5enmod mcrypt<br/<br/>
 
-And then restart the server: service apache2 restart ( or apache2ctl restart )
+Then add mcrypt.so to php.ini and restart the server: service apache2 restart ( or apache2ctl restart )<br/>
