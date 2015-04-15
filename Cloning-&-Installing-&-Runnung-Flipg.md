@@ -7,6 +7,7 @@ After cloning, you will be ready to running flipg if you have the following pack
 * php-mcrypt
 * php-mongo
 * php-gd
+
 # Running
 To run flipg you might use the internal webservice, **which is for development only**. To do that, go to flipg directory and run the _artisan_ command: `php artisan serve`
 After that, flipg will be running on http://localhost:8000/.
