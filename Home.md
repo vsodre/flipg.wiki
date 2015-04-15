@@ -1,1 +1,1 @@
-Welcome to the flipg wiki!
+# Welcome to the flipg wiki!
