@@ -1,0 +1,1 @@
+When making changes on composer, remember to delete vendor/compiled.php before running 'composer update'
