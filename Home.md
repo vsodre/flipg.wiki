@@ -5,7 +5,6 @@ FlipG is the final project of software engineering class at UWGB.
 # Requirements for running FlipG
 
 Since FlipG is based on Laravel framework, they have the same [requirements](http://laravel.com/docs/5.0#server-requirements):
-
 * PHP >= 5.4
 * Mcrypt PHP Extension
 * OpenSSL PHP Extension
